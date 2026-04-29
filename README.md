@@ -62,7 +62,7 @@ Analysis of the model coefficients revealed the major drivers of negative sentim
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/ROHITGANESHE/ML-Model--Workflows-Sentiment-Analysis-Project-main.git
+git clone https://github.com/pruthvipatil26/ML-Workflows-Sentiment-Analysis-Project.git
 cd ML-Workflows-Sentiment-Analysis-Project
 
 ```
@@ -126,4 +126,4 @@ Then open your browser to `http://127.0.0.1:5000`.
 
 ---
 
-*Created by Rohit*
+*Created by Pruthviraj*
